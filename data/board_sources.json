@@ -1,0 +1,27 @@
+{
+    "sources": [
+      {
+        "name": "Remotive",
+        "kind": "remotive_api",
+        "url": "https://remotive.com/api/remote-jobs"
+      },
+      {
+        "name": "We Work Remotely",
+        "kind": "wwr_rss",
+        "url": "https://weworkremotely.com/remote-jobs.rss"
+      },
+      {
+        "name": "Grüns",
+        "kind": "greenhouse",
+        "board_name": "gruns",
+        "company": "Grüns"
+      },
+      {
+        "name": "Figma",
+        "kind": "greenhouse",
+        "board_name": "figma",
+        "company": "Figma"
+      }
+    ]
+  }
+  

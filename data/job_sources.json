@@ -1,0 +1,38 @@
+{
+    "sources": [
+  
+      { "name": "Figma", "kind": "greenhouse", "board_name": "figma", "company": "Figma" },
+      { "name": "Notion", "kind": "greenhouse", "board_name": "makenotion", "company": "Notion" },
+      { "name": "Canva", "kind": "lever", "board_name": "canva", "company": "Canva" },
+      { "name": "Stripe", "kind": "lever", "board_name": "stripe", "company": "Stripe" },
+      { "name": "Shopify", "kind": "lever", "board_name": "shopify", "company": "Shopify" },
+      { "name": "Intercom", "kind": "lever", "board_name": "intercom", "company": "Intercom" },
+      { "name": "Linear", "kind": "lever", "board_name": "linear", "company": "Linear" },
+      { "name": "Discord", "kind": "greenhouse", "board_name": "discord", "company": "Discord" },
+      { "name": "Airbnb", "kind": "lever", "board_name": "airbnb", "company": "Airbnb" },
+      { "name": "Robinhood", "kind": "lever", "board_name": "robinhood", "company": "Robinhood" },
+  
+      { "name": "Plaid", "kind": "greenhouse", "board_name": "plaid", "company": "Plaid" },
+      { "name": "OpenAI", "kind": "greenhouse", "board_name": "openai", "company": "OpenAI" },
+      { "name": "Scale AI", "kind": "greenhouse", "board_name": "scaleai", "company": "Scale AI" },
+      { "name": "Rippling", "kind": "greenhouse", "board_name": "rippling", "company": "Rippling" },
+      { "name": "Brex", "kind": "greenhouse", "board_name": "brex", "company": "Brex" },
+      { "name": "Flexport", "kind": "greenhouse", "board_name": "flexport", "company": "Flexport" },
+      { "name": "Gusto", "kind": "greenhouse", "board_name": "gusto", "company": "Gusto" },
+      { "name": "Retool", "kind": "greenhouse", "board_name": "retool", "company": "Retool" },
+      { "name": "Vercel", "kind": "greenhouse", "board_name": "vercel", "company": "Vercel" },
+      { "name": "Airtable", "kind": "greenhouse", "board_name": "airtable", "company": "Airtable" },
+  
+      { "name": "Zapier", "kind": "greenhouse", "board_name": "zapier", "company": "Zapier" },
+      { "name": "Dropbox", "kind": "greenhouse", "board_name": "dropbox", "company": "Dropbox" },
+      { "name": "Miro", "kind": "greenhouse", "board_name": "miro", "company": "Miro" },
+      { "name": "Calendly", "kind": "greenhouse", "board_name": "calendly", "company": "Calendly" },
+      { "name": "Webflow", "kind": "greenhouse", "board_name": "webflow", "company": "Webflow" },
+      { "name": "Asana", "kind": "greenhouse", "board_name": "asana", "company": "Asana" },
+      { "name": "ClickUp", "kind": "greenhouse", "board_name": "clickup", "company": "ClickUp" },
+      { "name": "Grüns", "kind": "greenhouse", "board_name": "gruns", "company": "Grüns" },
+      { "name": "Supabase", "kind": "greenhouse", "board_name": "supabase", "company": "Supabase" },
+      { "name": "Posthog", "kind": "greenhouse", "board_name": "posthog", "company": "Posthog" }
+  
+    ]
+  }
